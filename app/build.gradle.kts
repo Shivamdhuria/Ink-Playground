@@ -10,12 +10,12 @@ plugins {
 
 android {
     //  namespace = "com.nicos.ink_api_compose"
-    namespace = "com.nicos.ink_api_compose"
+    namespace = "com.some.sketch"
     buildToolsVersion = "36.0.0"
     compileSdk = 36
 
     defaultConfig {
-        applicationId ="com.nicos.ink_api_compose"
+        applicationId ="com.some.sketch"
         minSdk = 30
         targetSdk = 36
         versionCode = 1
