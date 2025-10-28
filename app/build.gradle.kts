@@ -5,13 +5,14 @@ plugins {
 }
 
 android {
+    buildToolsVersion = "36.0.0"
     namespace = "com.mmartosdev.ink.playground"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.mmartosdev.ink.playground"
         minSdk = 30
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
 
@@ -25,11 +26,11 @@ android {
         }
     }
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_1_8
-        targetCompatibility = JavaVersion.VERSION_1_8
+        sourceCompatibility = JavaVersion.VERSION_21  // Changed from VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_21  // Changed from VERSION_1_8
     }
     kotlinOptions {
-        jvmTarget = "1.8"
+        jvmTarget = "21"  // Changed from "1.8"
     }
     buildFeatures {
         compose = true
@@ -37,6 +38,7 @@ android {
 }
 
 dependencies {
+    implementation(libs.androidx.graphics.core)
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
